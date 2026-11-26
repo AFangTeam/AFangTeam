@@ -7,8 +7,11 @@ I make videos about cameras, sound and the tools I use in my studio. Most projec
 ### From my studio
 
 - **[PrintLab](https://github.com/AFangTeam/PrintLab)** — Take a 3D print from a sketch to a physical part with Codex. Keep the CAD revisions, slices, materials and print notes together. [YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [Bilibili · 阿方EricFang](https://www.bilibili.com/video/BV1r1W26hEHg/)
+
 - **[chatcut-to-fcpxml](https://github.com/AFangTeam/chatcut-to-fcpxml)** — Move a ChatCut edit into Final Cut Pro with cuts, zoom keyframes and captions you can still edit. [Bilibili demo · 阿方mini](https://www.bilibili.com/video/BV17M8P6EEgD/)
+
 - **[Doubletake](https://github.com/AFangTeam/Doubletake)** — Match photos from two cameras by capture time, zoom into the same detail and export the side-by-side comparison for a video. Built from source on macOS.
+
 - **[VoicePad](https://github.com/AFangTeam/VoicePad)** — Hear how much shotgun mic and lav mic you want in the mix, then export a fresh audio track with the original video. Watch the ATV-SG1 field test and mixing demo on [YouTube](https://www.youtube.com/watch?v=CSBuneV2C_4) or [Bilibili · 阿方mini](https://www.bilibili.com/video/BV1MFpy6hEhn/).
 
 My videos are in Mandarin. Find me on [YouTube](https://www.youtube.com/@ericforfang8055) · [Bilibili](https://space.bilibili.com/34284309) / [阿方mini](https://space.bilibili.com/3493282782906557) · [小红书](https://xhslink.com/m/7jHrajVoF0d) · [抖音](https://v.douyin.com/t1W2qNgPmmw).
