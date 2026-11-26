@@ -1,38 +1,14 @@
-### Hi, I'm afang (阿方)
+## Hi, I’m afang (阿方)
 
-I build small AI tools for people who make things — Agent Skills, macOS apps, and the occasional script that saves an afternoon. Then I explain them to ~120k followers across Chinese video platforms.
+[简体中文](https://github.com/AFangTeam/AFangTeam/blob/main/README.zh-CN.md)
 
-Most of what I publish here came out of doing the actual job first. If a repo documents a trap, it's because I fell into it.
+I make videos about cameras, sound and the tools I use in my studio. Most projects here started with a job I had to do myself, from matching frames shot on two cameras to keeping track of what changed between 3D prints.
 
-**Currently shipping**
+### From my studio
 
-| | |
-|---|---|
-| [**PrintLab**](https://github.com/AFangTeam/PrintLab) | **From an idea to a 3D-printing project.** A Mac / Windows workspace for working with Codex on designs, CAD, slicing, materials and print records. Device support and verified limits are documented in the repository. <br>Chinese walkthrough: [▶ YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [▶ Bilibili](https://www.bilibili.com/video/BV1r1W26hEHg/) |
-| [**chatcut-to-fcpxml**](https://github.com/AFangTeam/chatcut-to-fcpxml) | **ChatCut → Final Cut Pro.** Hands a ChatCut timeline off to FCP as an editable FCPXML project — frame-exact cuts, keyframed zooms and iTT captions intact. An Agent Skill for Claude Code and Codex. <br>[▶ Walkthrough](https://www.bilibili.com/video/BV17M8P6EEgD/) |
-| [**Doubletake**](https://github.com/AFangTeam/Doubletake) | **Two cameras, one subject, side by side.** A macOS app that lays two shoots on one EXIF timeline, pairs the corresponding frames, compares them with synced zoom, and exports the result sized for 4K video inserts. |
+- **[PrintLab](https://github.com/AFangTeam/PrintLab)** — Take a 3D print from a sketch to a physical part with Codex. Keep the CAD revisions, slices, materials and print notes together. [YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [Bilibili · 阿方EricFang](https://www.bilibili.com/video/BV1r1W26hEHg/)
+- **[chatcut-to-fcpxml](https://github.com/AFangTeam/chatcut-to-fcpxml)** — Move a ChatCut edit into Final Cut Pro with cuts, zoom keyframes and captions you can still edit. [Bilibili demo · 阿方mini](https://www.bilibili.com/video/BV17M8P6EEgD/)
+- **[Doubletake](https://github.com/AFangTeam/Doubletake)** — Match photos from two cameras by capture time, zoom into the same detail and export the side-by-side comparison for a video. Built from source on macOS.
+- **[VoicePad](https://github.com/AFangTeam/VoicePad)** — Hear how much shotgun mic and lav mic you want in the mix, then export a fresh audio track with the original video. Watch the ATV-SG1 field test and mixing demo on [YouTube](https://www.youtube.com/watch?v=CSBuneV2C_4) or [Bilibili · 阿方mini](https://www.bilibili.com/video/BV1MFpy6hEhn/).
 
-**Find me**
-
-| | | |
-|---|---|---|
-| 哔哩哔哩 | 阿方EricFang | [space.bilibili.com/34284309](https://space.bilibili.com/34284309) |
-| 小红书 | 阿方EricFang | [xhslink.com/m/7jHrajVoF0d](https://xhslink.com/m/7jHrajVoF0d) |
-| 抖音 | 阿方EricFang | [v.douyin.com/t1W2qNgPmmw](https://v.douyin.com/t1W2qNgPmmw) |
-| YouTube | @ericforfang8055 | [youtube.com/@ericforfang8055](https://www.youtube.com/@ericforfang8055) |
-
----
-
-### 你好，我是阿方
-
-我做给创作者用的 AI 小工具 —— Agent Skills、macOS app，还有一些能省下一下午的小脚本，然后把它们讲给各平台上大约 12 万关注我的人听。
-
-这里放出来的东西基本都是先拿去干活、再整理成仓库的。如果某个仓库里写了一个坑，那是因为我自己先掉进去过。
-
-**在做的**
-
-| | |
-|---|---|
-| [**PrintLab**](https://github.com/AFangTeam/PrintLab) | **把想法接着做成一件东西。** Mac / Windows 上的 3D 打印工作台，与 Codex 一起整理设计、CAD、切片、材料和打印记录。机型支持与验证边界见项目说明。 <br>中文演示：[▶ YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [▶ B 站](https://www.bilibili.com/video/BV1r1W26hEHg/) |
-| [**chatcut-to-fcpxml**](https://github.com/AFangTeam/chatcut-to-fcpxml) | **ChatCut → Final Cut Pro。** 把 ChatCut 时间线帧级精确地交接给 Final Cut Pro，关键帧推镜和 iTT 字幕都不丢。Claude Code 和 Codex 都能用的 Agent Skill。 <br>[▶ 演示视频](https://www.bilibili.com/video/BV17M8P6EEgD/) |
-| [**Doubletake**](https://github.com/AFangTeam/Doubletake) | **两台相机，同一个东西，并排比。** macOS app：把两次拍摄铺在同一条 EXIF 时间轴上，配对出真正对应的两张，同步放大着看，再一键导出成能直接放进 4K 视频的对比图。 |
+My videos are in Mandarin. Find me on [YouTube](https://www.youtube.com/@ericforfang8055) · [Bilibili](https://space.bilibili.com/34284309) / [阿方mini](https://space.bilibili.com/3493282782906557) · [小红书](https://xhslink.com/m/7jHrajVoF0d) · [抖音](https://v.douyin.com/t1W2qNgPmmw).
