@@ -8,6 +8,10 @@
 
 和 Codex 把一个想法做成拿得起来的 3D 打印件。每一版 CAD、切片、耗材和实物反馈都放在同一个项目里。[YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [B 站主号 · 阿方EricFang](https://www.bilibili.com/video/BV1r1W26hEHg/)
 
+### [TriBody-Agents · 三体多 Agent 协同监工台](https://github.com/AFangTeam/TriBody-Agents)
+
+把中枢（Gemini / Antigravity）、执行（Codex）与高门槛顾问（Claude Opus）收进免权限网页 App（PWA）与 3D 星盘，支持 Mac、Windows 与 iPad 局域网监工。[YouTube](https://www.youtube.com/watch?v=JwBqrKzmcXE) · [B 站主号 · 阿方EricFang](https://www.bilibili.com/video/BV1DCCqzSEJA/) · [小红书](https://www.xiaohongshu.com/explore/6b195b4300000000130055fd)
+
 ### 剪辑、收音与相机工具
 
 - **[chatcut-to-fcpxml](https://github.com/AFangTeam/chatcut-to-fcpxml/blob/main/README.zh-CN.md)** — 把 ChatCut 剪好的时间线交给 Final Cut Pro，剪辑点、推镜关键帧和字幕都能接着改。[B 站演示 · 阿方mini](https://www.bilibili.com/video/BV17M8P6EEgD/)

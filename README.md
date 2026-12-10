@@ -8,6 +8,10 @@ I make videos about cameras, sound and the tools I use in my studio. Most projec
 
 Take a 3D print from a sketch to a physical part with Codex. Keep the CAD revisions, slices, materials and print notes together. [YouTube](https://www.youtube.com/watch?v=q7G8J5Tz0aQ) · [Bilibili · 阿方EricFang](https://www.bilibili.com/video/BV1r1W26hEHg/)
 
+### [TriBody-Agents · Three-body multi-agent cockpit](https://github.com/AFangTeam/TriBody-Agents)
+
+Coordinate Gemini/Antigravity, Codex and high-bar Claude Opus inside a zero-permission Web App (PWA) and 3D orbital HUD for Mac, Windows and iPad. [YouTube](https://www.youtube.com/watch?v=JwBqrKzmcXE) · [Bilibili · 阿方EricFang](https://www.bilibili.com/video/BV1DCCqzSEJA/) · [Xiaohongshu](https://www.xiaohongshu.com/explore/6b195b4300000000130055fd)
+
 ### Editing, audio and camera tools
 
 - **[chatcut-to-fcpxml](https://github.com/AFangTeam/chatcut-to-fcpxml)** — Move a ChatCut edit into Final Cut Pro with cuts, zoom keyframes and captions you can still edit. [Bilibili demo · 阿方mini](https://www.bilibili.com/video/BV17M8P6EEgD/)
