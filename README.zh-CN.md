@@ -1,6 +1,6 @@
 ## 你好，我是阿方
 
-[English](https://github.com/AFangTeam)
+**[在 YouTube 看阿方的视频](https://www.youtube.com/@ericforfang8055)** · [English](https://github.com/AFangTeam)
 
 我拍相机、收音和工作室工具的视频。这里的项目大多是我自己先拿来干活，再整理出来给大家用的。比如，两台相机拍了同一个场景，怎么找出对应的两张照片？同一个零件打了好几版，上次到底改了哪里？
 
@@ -16,7 +16,7 @@
 
 - **[chatcut-to-fcpxml](https://github.com/AFangTeam/chatcut-to-fcpxml/blob/main/README.zh-CN.md)** — 把 ChatCut 剪好的时间线交给 Final Cut Pro，剪辑点、推镜关键帧和字幕都能接着改。[B 站演示 · 阿方mini](https://www.bilibili.com/video/BV17M8P6EEgD/)
 
-- **[VoicePad](https://github.com/AFangTeam/VoicePad/blob/main/README.zh-CN.md)** — 拍摄时同时收下枪麦和领夹麦，剪辑时拖动调音板，听好两支麦的比例再导出，原视频画面直通。ATV-SG1 实拍里有调音演示。[YouTube](https://www.youtube.com/watch?v=CSBuneV2C_4) · [B 站小号 · 阿方mini](https://www.bilibili.com/video/BV1MFpy6hEhn/)
+- **[VoicePad](https://github.com/AFangTeam/VoicePad/blob/main/README.zh-CN.md)** — 拍摄时同时收下枪麦和领夹麦，剪辑时拖动调音板，听好两支麦的比例再导出，原视频画面直通。ATV-SG1 实拍里有调音演示。[YouTube · 1:50 调音演示](https://www.youtube.com/watch?v=CSBuneV2C_4&t=110s) · [B 站小号 · 阿方mini](https://www.bilibili.com/video/BV1MFpy6hEhn/)
 
 - **[Doubletake](https://github.com/AFangTeam/Doubletake/blob/main/README.zh-CN.md)** — 按拍摄时间找到两台相机对应的照片，同步放大看同一处细节，再导出能直接放进视频的对比图。macOS 上从源码构建。
 
